@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+:root{
+  --brand:#0d6efd;
+  --muted:#6c757d;
+  --card-bg:#ffffff;
+}
+*{box-sizing:border-box;font-family:'Cairo',sans-serif}
+html,body{height:100%;background:#f5f7fa}
+body{direction:rtl}
+.navbar-brand{font-weight:700}
+.sidebar{min-height:100vh;background:linear-gradient(180deg,#ffffff,#f8fafc);border-left:1px solid #eef2f6}
+.nav-link{color:#344054}
+.nav-link.active{background:var(--brand);color:#fff;border-radius:8px}
+.card{border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.form-control{border-radius:8px}
+.btn-primary{border-radius:10px}
+.table thead th{border-bottom:2px solid #eef2f6}
+.page-title{font-size:1.25rem;font-weight:600}
+.footer{font-size:0.9rem;color:var(--muted);padding:20px 0}
+.logo-box{background:linear-gradient(90deg,var(--brand),#4aa3ff);color:#fff;padding:10px 14px;border-radius:10px}
+.card-img-preview{max-height:140px;object-fit:cover;border-radius:8px}
+
+/* small adjustments */
+@media (max-width:991px){
+  .sidebar{display:none}
+}
